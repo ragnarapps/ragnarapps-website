@@ -176,6 +176,11 @@
   .hero-store-btn small { font-family: 'Barlow Condensed', sans-serif; font-size: 0.55rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.8; }
   .hero-store-btn strong { font-family: 'Barlow', sans-serif; font-size: 0.85rem; font-weight: 600; }
   @media (max-width: 600px) { .hero-app { flex-direction: column; } .hero-app-text { text-align: center; } }
+  .hero-shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 60px 8px; max-width: 1200px; margin: 28px auto 0; scroll-snap-type: x mandatory; justify-content: center; }
+  .hero-shots::-webkit-scrollbar { height: 6px; }
+  .hero-shots::-webkit-scrollbar-thumb { background: rgba(42,143,212,0.3); border-radius: 3px; }
+  .hero-shots img { flex: 0 0 auto; width: 170px; border-radius: 16px; border: 5px solid #11202f; display: block; box-shadow: 0 14px 36px rgba(0,0,0,0.45); scroll-snap-align: center; }
+  @media (max-width: 900px) { .hero-shots { justify-content: flex-start; padding: 4px 24px 8px; } }
 
   .btn-primary {
     font-family: 'Barlow Condensed', sans-serif; font-size: 0.85rem;
@@ -561,6 +566,14 @@
         <span><small>Get it on</small><strong>Google Play</strong></span>
       </a>
     </div>
+  </div>
+
+  <div class="hero-shots">
+    <img src="tax-day-tracker-assets/01_home.png" alt="Tax Day Tracker — 183-day tracker">
+    <img src="tax-day-tracker-assets/02_trip_detail.png" alt="Tax Day Tracker — live SAT timer">
+    <img src="tax-day-tracker-assets/03_earnings_total.png" alt="Tax Day Tracker — earnings breakdown">
+    <img src="tax-day-tracker-assets/04_earnings_by_trip.png" alt="Tax Day Tracker — earnings by trip">
+    <img src="tax-day-tracker-assets/06_planner.png" alt="Tax Day Tracker — day planner">
   </div>
 
 </section>
